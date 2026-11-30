@@ -1,0 +1,31 @@
+# Quartus compilation and synthesis directories
+db/
+incremental_db/
+output_files/
+
+# ModelSim / simulation artifacts
+work/
+vsim.wlf
+transcript
+*.wlf
+*.mti
+*.mpf
+
+# Quartus temporary / workspace / backup files
+*.qws
+*.bak
+*.sld
+*.jdi
+*.pin
+*.sof
+*.pof
+*.cdf
+*.done
+*.rpt
+*.summary
+*.smsg
+*.qmsg
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
